@@ -16,18 +16,17 @@ Journal Publications
 
 [12] Li, M., Lin, X., Liu, T., **Zhang, Z.**, Yin, Y.\* (2026). Regulating crowdsourced parcel delivery services with order consolidation and traffic congestion. *<u>Transportation Research Part E: Logistics and Transportation Review</u>*, 213, 105054. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://www.sciencedirect.com/science/article/pii/S1366554526003935)
 
-[11] Wang, Y., **Zhang, Z.**, Yang, J., Li, J., Shen Z.J.M.\* (2026). Should mini-electric vehicles be embraced? A perspective from equilibrium analysis. *<u>Transportation Research Part E: Logistics and Transportation Review</u>*, 209, 104755. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.tre.2026.104755)
+[11] Wang, Y., **Zhang, Z.**, Yang, J., Li, J., Shen Z.J.M.\* (2026). Should micro electric vehicles be embraced? A perspective from equilibrium analysis. *<u>Transportation Research Part E: Logistics and Transportation Review</u>*, 209, 104755. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.tre.2026.104755)
 
 [10] **Zhang, Z.**, Zhang, F, Liu, W.\* (2026). Parking management and operation: A comprehensive review. *<u>Transport Economics and Management</u>*, 4, 14-37. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.team.2025.12.001)
 
-[9] **Zhang, Z.**, Lin, J., Gong, Z., Zhang, F.\* (2026). The emergence of rideshare buddy-pooling platform: Dynamic user
-equilibrium and operation decisions. *<u>Transportation Research Part C: Emerging
+[9] **Zhang, Z.**, Lin, J., Gong, Z., Zhang, F.\* (2026). The emergence of rideshare buddy-pooling behavior: Dynamic user choices and mobility platform operation decisions. *<u>Transportation Research Part C: Emerging
 Technologies</u>*, 182, 105427. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.trc.2025.105427)
 
 
 [8] Gao, Y., Liu, W.\*, **Zhang, Z.**, Du, B. (2025). Managing parking and charging services for electric autonomous vehicles considering vehicle-to-grid facilities. *<u>Transportation Research Part A: Policy and Practice</u>*, 201, 104680. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.tra.2025.104680)
 
-[7] **Zhang, Z.**, Liu, W., Zhang, F.\* (2025). To park or to share your autonomous vehicle? *<u>Transportation
+[7] **Zhang, Z.**, Zhang, F.\*, Liu, W. (2025). To park or to share your autonomous vehicle? *<u>Transportation
 Research Part B: Methodological</u>*, 200, 103305. [<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/20b22062-dd18-4c2c-a2f4-3167eb718aa0"/>](https://doi.org/10.1016/j.trb.2025.103305)
 
 
