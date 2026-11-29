@@ -13,6 +13,15 @@
       target.search = url.search;
       target.searchParams.set('lang', chosen);
       target.hash = url.hash;
+      // Count only the destination page and retain its original traffic source.
+      window.zzLanguageRedirecting = true;
+      try {
+        sessionStorage.setItem('zz-analytics-referrer', JSON.stringify({
+          referrer: document.referrer,
+          destination: target.pathname,
+          timestamp: Date.now()
+        }));
+      } catch (_) { /* Language switching also works without session storage. */ }
       location.replace(target.href);
     }
   } catch (_) { /* Both static language pages remain usable without storage. */ }
